@@ -11,3 +11,4 @@ A make.fun entry for "Drop It Like It's Prod": one line about being careful with
 The entry text was chosen from several candidates through head-to-head duels in both orders, and the winner was kept. The program writes the chosen line to `/output/entry.txt`.
 
 Run it with `node main.ts`.
+Rebuilt 2026-12-07 to attach usage rows; entry text unchanged.

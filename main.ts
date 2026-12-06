@@ -1,3 +1,4 @@
+// make.fun entry — rebuilt 2026-12-07; entry text unchanged
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
